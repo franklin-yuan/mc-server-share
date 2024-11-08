@@ -1,1 +1,1 @@
-set authtoken=auth
+set authtoken=REDACTED
